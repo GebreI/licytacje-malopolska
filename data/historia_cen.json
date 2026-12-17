@@ -978,5 +978,75 @@
   "rok": 2025,
   "mediana_m2": 5228,
   "transakcje": 98
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2016,
+  "mediana_m2": 3060,
+  "transakcje": 276
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2017,
+  "mediana_m2": 3211,
+  "transakcje": 232
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2018,
+  "mediana_m2": 3433,
+  "transakcje": 233
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2019,
+  "mediana_m2": 3841,
+  "transakcje": 364
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2020,
+  "mediana_m2": 4643,
+  "transakcje": 397
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2021,
+  "mediana_m2": 5137,
+  "transakcje": 470
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2022,
+  "mediana_m2": 5749,
+  "transakcje": 232
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2023,
+  "mediana_m2": 6203,
+  "transakcje": 261
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2024,
+  "mediana_m2": 6853,
+  "transakcje": 412
+ },
+ {
+  "powiat": "m. Nowy Sącz",
+  "obszar": "powiat m. Nowy Sącz",
+  "rok": 2025,
+  "mediana_m2": 6697,
+  "transakcje": 333
  }
 ]

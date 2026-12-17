@@ -271,5 +271,18 @@
   "transakcyjna_zakres": "powiat gorlicki",
   "transakcyjna_rok": 2025,
   "transakcyjna_url": "https://bdl.stat.gov.pl/api/v1/data/by-variable/633687?unit-level=5&unit-parent-id=011200000000&year=2025&format=json"
+ },
+ {
+  "miejscowosc": "Nowy Sącz",
+  "gmina": "Nowy Sącz",
+  "powiat": "m. Nowy Sącz",
+  "ofertowa_m2": 7248,
+  "ofertowa_zakres": "gmina Nowy Sącz (całe miasto)",
+  "ofertowa_data": "2026-12",
+  "ofertowa_url": "https://realadvisor.pl/pl/ceny-mieszkan/gmina-nowy-sacz",
+  "transakcyjna_m2": 6697,
+  "transakcyjna_zakres": "powiat m. Nowy Sącz",
+  "transakcyjna_rok": 2025,
+  "transakcyjna_url": "https://bdl.stat.gov.pl/api/v1/data/by-variable/633687?unit-level=5&unit-parent-id=011200000000&year=2025&format=json"
  }
 ]
